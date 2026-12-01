@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.onrender.eight0_knee_pm_brief.twa",
+        "sha256_cert_fingerprints": ["FD:55:FD:2B:BA:78:AA:94:1E:4E:15:9A:A4:67:CF:AB:9F:D0:DC:24:71:D6:1C:97:72:6B:EB:1B:8B:53:30:37"]
+      }
+    }]
